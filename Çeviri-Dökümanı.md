@@ -1,0 +1,1 @@
+Soruları buraya yazabiliriz belki, sonra cevaplarız belki de dökümana dönüşür
