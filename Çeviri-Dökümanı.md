@@ -5,4 +5,4 @@
 **Cevaplayacak kişi cevap 1 şeklinde ilgili soruya cevap bırakabilir.**
 **Teşekkürler**
 
-**Soru 1 :** Bu hangi sunucu üzerinde çalışmış oluyor? 
+**Soru 1 :** Bu uygulama node.js üzerinde mi çalışmış oluyor? 
