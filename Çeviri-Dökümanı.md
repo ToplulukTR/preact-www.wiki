@@ -1,4 +1,3 @@
-Soruları buraya yazabiliriz belki, sonra cevaplarız belki de dökümana dönüşür
 **Mehmet Köse** arkadaşımız güzel bir video hazırlamış : https://www.youtube.com/watch?v=rClanoxW574
 
 **Merhaba,**
