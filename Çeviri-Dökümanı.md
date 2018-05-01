@@ -6,5 +6,7 @@
 **Teşekkürler**
 
 **Soru 1 :** Bu uygulama node.js üzerinde mi çalışmış oluyor? 
+***
+
 **Soru 2 :** Herhangi bir commit yapmak için git bash üzerinden clone yaptıktan sonra git commit yada git push işlemiyor,
 bura içinde bir anlatım girilebilir mi?
